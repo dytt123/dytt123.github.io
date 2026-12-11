@@ -751,7 +751,7 @@
         
         <header>
             <h1><i class="fas fa-film"></i> 最新影视资源库</h1>
-            <p class="subtitle">I wish I knew how to quit you. 《断背山》</p>
+            <p class="subtitle">让人类永远保持理智，确实是一种奢求。 《流浪地球》</p>
             
         </header>
         
@@ -782,11 +782,19 @@
                 <div class="calendar-grid">
                     
             <div class="calendar-day today active" 
+                 data-date="2026-12-12"
+                 data-count="7">
+                <div class="day-number">2026-12-12</div>
+                <div class="movie-count">新增7部</div>
+                <a href="index.html" class="day-link"></a>
+            </div>
+            
+            <div class="calendar-day past" 
                  data-date="2026-12-11"
                  data-count="14">
                 <div class="day-number">2026-12-11</div>
                 <div class="movie-count">新增14部</div>
-                <a href="index.html" class="day-link"></a>
+                <a href="202612/20261211.html" class="day-link"></a>
             </div>
             
             <div class="calendar-day past" 
@@ -831,9 +839,9 @@
             
             <div class="calendar-day past" 
                  data-date="2026-12-05"
-                 data-count="6">
+                 data-count="5">
                 <div class="day-number">2026-12-05</div>
-                <div class="movie-count">新增6部</div>
+                <div class="movie-count">新增5部</div>
                 <a href="202612/20261205.html" class="day-link"></a>
             </div>
             
@@ -1013,21 +1021,13 @@
                 
             </div>
             
-            <div class="calendar-day past" 
-                 data-date="2026-11-12"
-                 data-count="9">
-                <div class="day-number">2026-11-12</div>
-                <div class="movie-count">新增9部</div>
-                <a href="202611/20261112.html" class="day-link"></a>
-            </div>
-            
                 </div>
                 <div class="calendar-footer">
                     <div class="date-range">
                         <i class="fas fa-history"></i> 只显示最近30天数据
                     </div>
                     <div class="total-count">
-                        <i class="fas fa-film"></i> 最近30天累计: 236 部电影
+                        <i class="fas fa-film"></i> 最近30天累计: 233 部电影
                     </div>
                 </div>
             </div>
@@ -1035,8 +1035,92 @@
         
         
         <section class="category-section" 
-                data-category="最近热播电视剧" 
+                data-category="国产电影" 
                 data-count="1"
+                style="opacity: 1; transform: translateY(0); display: block; visibility: visible;">
+            <div class="category-header">
+                <div class="category-icon" style="background: linear-gradient(135deg, #4361ee, #3a0ca3);">
+                    <i class="fas fa-film"></i>
+                </div>
+                <h2 class="category-title">国产电影</h2>
+                <div class="category-count">
+                    <span>1 部影片</span>
+                </div>
+            </div>
+            
+            <div class="movies-grid" style="opacity: 1; visibility: visible;">
+                
+        <div class="movie-card">
+            
+            <div class="movie-poster-container">
+                <img src="https://image.tmdb.org/t/p/w500/uofN38bDaG3qYeLoerXynlVRHRt.jpg" 
+                     alt="S什么意思夫妇2026" 
+                     class="movie-poster"
+                     onerror="this.src=./img/hongbao.jpg">
+                <div class="movie-poster-overlay"></div>
+            </div>
+            <div class="movie-info">
+                <h3 class="movie-title">S什么意思夫妇2026</h3>
+                <span class="download-type">夸克</span>
+                <a href="https://pan.quark.cn/s/d152c1ad5aba" class="download-btn" target="_blank">
+                    <i class="fas fa-download"></i> 立即观看
+                </a>
+            </div>
+        </div>
+        
+            </div>
+            
+            <!-- 调试信息 -->
+            <div style="display: none; margin-top: 10px; font-size: 12px; color: #666;">
+                分类: 国产电影, 电影数量: 1
+            </div>
+        </section>
+        <br>
+        <section class="category-section" 
+                data-category="日韩剧集" 
+                data-count="1"
+                style="opacity: 1; transform: translateY(0); display: block; visibility: visible;">
+            <div class="category-header">
+                <div class="category-icon" style="background: linear-gradient(135deg, #4361ee, #3a0ca3);">
+                    <i class="fas fa-film"></i>
+                </div>
+                <h2 class="category-title">日韩剧集</h2>
+                <div class="category-count">
+                    <span>1 部影片</span>
+                </div>
+            </div>
+            
+            <div class="movies-grid" style="opacity: 1; visibility: visible;">
+                
+        <div class="movie-card">
+            <div class="badge">热门</div>
+            <div class="movie-poster-container">
+                <img src="./img/hongbao.jpg" 
+                     alt="M梦响年代2026" 
+                     class="movie-poster"
+                     onerror="this.src=./img/hongbao.jpg">
+                <div class="movie-poster-overlay"></div>
+            </div>
+            <div class="movie-info">
+                <h3 class="movie-title">M梦响年代2026</h3>
+                <span class="download-type">夸克</span>
+                <a href="https://pan.quark.cn/s/5f4ac418a527" class="download-btn" target="_blank">
+                    <i class="fas fa-download"></i> 立即观看
+                </a>
+            </div>
+        </div>
+        
+            </div>
+            
+            <!-- 调试信息 -->
+            <div style="display: none; margin-top: 10px; font-size: 12px; color: #666;">
+                分类: 日韩剧集, 电影数量: 1
+            </div>
+        </section>
+        <br>
+        <section class="category-section" 
+                data-category="最近热播电视剧" 
+                data-count="2"
                 style="opacity: 1; transform: translateY(0); display: block; visibility: visible;">
             <div class="category-header">
                 <div class="category-icon" style="background: linear-gradient(135deg, #4361ee, #3a0ca3);">
@@ -1044,25 +1128,44 @@
                 </div>
                 <h2 class="category-title">最近热播电视剧</h2>
                 <div class="category-count">
-                    <span>1 部影片</span>
+                    <span>2 部影片</span>
                 </div>
             </div>
             
             <div class="movies-grid" style="opacity: 1; visibility: visible;">
                 
         <div class="movie-card">
-            
+            <div class="badge">热门</div>
             <div class="movie-poster-container">
                 <img src="./img/hongbao.jpg" 
-                     alt="Y云初令2026" 
+                     alt="H火场追凶2026" 
                      class="movie-poster"
                      onerror="this.src=./img/hongbao.jpg">
                 <div class="movie-poster-overlay"></div>
             </div>
             <div class="movie-info">
-                <h3 class="movie-title">Y云初令2026</h3>
+                <h3 class="movie-title">H火场追凶2026</h3>
                 <span class="download-type">夸克</span>
-                <a href="https://pan.quark.cn/s/fccf407ec645" class="download-btn" target="_blank">
+                <a href="https://pan.quark.cn/s/96d86df47e42" class="download-btn" target="_blank">
+                    <i class="fas fa-download"></i> 立即观看
+                </a>
+            </div>
+        </div>
+        
+
+        <div class="movie-card">
+            
+            <div class="movie-poster-container">
+                <img src="./img/hongbao.jpg" 
+                     alt="J疾风劲草2026" 
+                     class="movie-poster"
+                     onerror="this.src=./img/hongbao.jpg">
+                <div class="movie-poster-overlay"></div>
+            </div>
+            <div class="movie-info">
+                <h3 class="movie-title">J疾风劲草2026</h3>
+                <span class="download-type">夸克</span>
+                <a href="https://pan.quark.cn/s/2cf4c2ac7a05" class="download-btn" target="_blank">
                     <i class="fas fa-download"></i> 立即观看
                 </a>
             </div>
@@ -1072,13 +1175,13 @@
             
             <!-- 调试信息 -->
             <div style="display: none; margin-top: 10px; font-size: 12px; color: #666;">
-                分类: 最近热播电视剧, 电影数量: 1
+                分类: 最近热播电视剧, 电影数量: 2
             </div>
         </section>
         <br>
         <section class="category-section" 
                 data-category="欧美剧集" 
-                data-count="4"
+                data-count="1"
                 style="opacity: 1; transform: translateY(0); display: block; visibility: visible;">
             <div class="category-header">
                 <div class="category-icon" style="background: linear-gradient(135deg, #4361ee, #3a0ca3);">
@@ -1086,280 +1189,6 @@
                 </div>
                 <h2 class="category-title">欧美剧集</h2>
                 <div class="category-count">
-                    <span>4 部影片</span>
-                </div>
-            </div>
-            
-            <div class="movies-grid" style="opacity: 1; visibility: visible;">
-                
-        <div class="movie-card">
-            
-            <div class="movie-poster-container">
-                <img src="./img/hongbao.jpg" 
-                     alt="H黄蜂第四季2026" 
-                     class="movie-poster"
-                     onerror="this.src=./img/hongbao.jpg">
-                <div class="movie-poster-overlay"></div>
-            </div>
-            <div class="movie-info">
-                <h3 class="movie-title">H黄蜂第四季2026</h3>
-                <span class="download-type">夸克</span>
-                <a href="https://pan.quark.cn/s/eef18828fadc" class="download-btn" target="_blank">
-                    <i class="fas fa-download"></i> 立即观看
-                </a>
-            </div>
-        </div>
-        
-
-        <div class="movie-card">
-            <div class="badge">高分</div>
-            <div class="movie-poster-container">
-                <img src="./img/hongbao.jpg" 
-                     alt="S斯J嘉L丽X小J姐T探A案J集D第Q七J季2026" 
-                     class="movie-poster"
-                     onerror="this.src=./img/hongbao.jpg">
-                <div class="movie-poster-overlay"></div>
-            </div>
-            <div class="movie-info">
-                <h3 class="movie-title">S斯J嘉L丽X小J姐T探A案J集D第Q七J季2026</h3>
-                <span class="download-type">夸克</span>
-                <a href="https://pan.quark.cn/s/567bbb3857a1" class="download-btn" target="_blank">
-                    <i class="fas fa-download"></i> 立即观看
-                </a>
-            </div>
-        </div>
-        
-
-        <div class="movie-card">
-            
-            <div class="movie-poster-container">
-                <img src="./img/hongbao.jpg" 
-                     alt="S斯嘉丽小姐探案集第七季2026" 
-                     class="movie-poster"
-                     onerror="this.src=./img/hongbao.jpg">
-                <div class="movie-poster-overlay"></div>
-            </div>
-            <div class="movie-info">
-                <h3 class="movie-title">S斯嘉丽小姐探案集第七季2026</h3>
-                <span class="download-type">夸克</span>
-                <a href="https://pan.quark.cn/s/1ecf339e8101" class="download-btn" target="_blank">
-                    <i class="fas fa-download"></i> 立即观看
-                </a>
-            </div>
-        </div>
-        
-
-        <div class="movie-card">
-            
-            <div class="movie-poster-container">
-                <img src="./img/hongbao.jpg" 
-                     alt="T头条背后：琼贝妮·拉姆齐谋杀案2026" 
-                     class="movie-poster"
-                     onerror="this.src=./img/hongbao.jpg">
-                <div class="movie-poster-overlay"></div>
-            </div>
-            <div class="movie-info">
-                <h3 class="movie-title">T头条背后：琼贝妮·拉姆齐谋杀案2026</h3>
-                <span class="download-type">夸克</span>
-                <a href="https://pan.quark.cn/s/d4aa50f18b2d" class="download-btn" target="_blank">
-                    <i class="fas fa-download"></i> 立即观看
-                </a>
-            </div>
-        </div>
-        
-            </div>
-            
-            <!-- 调试信息 -->
-            <div style="display: none; margin-top: 10px; font-size: 12px; color: #666;">
-                分类: 欧美剧集, 电影数量: 4
-            </div>
-        </section>
-        <br>
-        <section class="category-section" 
-                data-category="欧美电影" 
-                data-count="8"
-                style="opacity: 1; transform: translateY(0); display: block; visibility: visible;">
-            <div class="category-header">
-                <div class="category-icon" style="background: linear-gradient(135deg, #4361ee, #3a0ca3);">
-                    <i class="fas fa-film"></i>
-                </div>
-                <h2 class="category-title">欧美电影</h2>
-                <div class="category-count">
-                    <span>8 部影片</span>
-                </div>
-            </div>
-            
-            <div class="movies-grid" style="opacity: 1; visibility: visible;">
-                
-        <div class="movie-card">
-            <div class="badge">收藏</div>
-            <div class="movie-poster-container">
-                <img src="https://image.tmdb.org/t/p/w500/5PVFeK7SZxqo7YWvMckUseLUQQQ.jpg" 
-                     alt="B百年幽魂2026" 
-                     class="movie-poster"
-                     onerror="this.src=./img/hongbao.jpg">
-                <div class="movie-poster-overlay"></div>
-            </div>
-            <div class="movie-info">
-                <h3 class="movie-title">B百年幽魂2026</h3>
-                <span class="download-type">夸克</span>
-                <a href="https://pan.quark.cn/s/fb12a0bbc555" class="download-btn" target="_blank">
-                    <i class="fas fa-download"></i> 立即观看
-                </a>
-            </div>
-        </div>
-        
-
-        <div class="movie-card">
-            
-            <div class="movie-poster-container">
-                <img src="https://image.tmdb.org/t/p/w500/nIc9dGVJAYtG3zMoHz8pWHmFC8B.jpg" 
-                     alt="B蝙蝠侠：骑士陨落第二部2026" 
-                     class="movie-poster"
-                     onerror="this.src=./img/hongbao.jpg">
-                <div class="movie-poster-overlay"></div>
-            </div>
-            <div class="movie-info">
-                <h3 class="movie-title">B蝙蝠侠：骑士陨落第二部2026</h3>
-                <span class="download-type">夸克</span>
-                <a href="https://pan.quark.cn/s/e0ad4b899aad" class="download-btn" target="_blank">
-                    <i class="fas fa-download"></i> 立即观看
-                </a>
-            </div>
-        </div>
-        
-
-        <div class="movie-card">
-            
-            <div class="movie-poster-container">
-                <img src="https://image.tmdb.org/t/p/w500/k1fRhxm3rXUp89S6ehgwbpc6ZdJ.jpg" 
-                     alt="D冻土追击2026" 
-                     class="movie-poster"
-                     onerror="this.src=./img/hongbao.jpg">
-                <div class="movie-poster-overlay"></div>
-            </div>
-            <div class="movie-info">
-                <h3 class="movie-title">D冻土追击2026</h3>
-                <span class="download-type">夸克</span>
-                <a href="https://pan.quark.cn/s/a55b1cf789ee" class="download-btn" target="_blank">
-                    <i class="fas fa-download"></i> 立即观看
-                </a>
-            </div>
-        </div>
-        
-
-        <div class="movie-card">
-            <div class="badge">热门</div>
-            <div class="movie-poster-container">
-                <img src="https://image.tmdb.org/t/p/w500/nOVlIy64Lo78pn1xRnPOh8idQ2i.jpg" 
-                     alt="G古灵2026" 
-                     class="movie-poster"
-                     onerror="this.src=./img/hongbao.jpg">
-                <div class="movie-poster-overlay"></div>
-            </div>
-            <div class="movie-info">
-                <h3 class="movie-title">G古灵2026</h3>
-                <span class="download-type">夸克</span>
-                <a href="https://pan.quark.cn/s/d915f7de6aff" class="download-btn" target="_blank">
-                    <i class="fas fa-download"></i> 立即观看
-                </a>
-            </div>
-        </div>
-        
-
-        <div class="movie-card">
-            
-            <div class="movie-poster-container">
-                <img src="https://image.tmdb.org/t/p/w500/aZECpoGsveEXtxogaz0GMiyVB6n.jpg" 
-                     alt="M墨2026" 
-                     class="movie-poster"
-                     onerror="this.src=./img/hongbao.jpg">
-                <div class="movie-poster-overlay"></div>
-            </div>
-            <div class="movie-info">
-                <h3 class="movie-title">M墨2026</h3>
-                <span class="download-type">夸克</span>
-                <a href="https://pan.quark.cn/s/c7f58d07641f" class="download-btn" target="_blank">
-                    <i class="fas fa-download"></i> 立即观看
-                </a>
-            </div>
-        </div>
-        
-
-        <div class="movie-card">
-            <div class="badge">高分</div>
-            <div class="movie-poster-container">
-                <img src="./img/hongbao.jpg" 
-                     alt="S圣父与光之使命2026" 
-                     class="movie-poster"
-                     onerror="this.src=./img/hongbao.jpg">
-                <div class="movie-poster-overlay"></div>
-            </div>
-            <div class="movie-info">
-                <h3 class="movie-title">S圣父与光之使命2026</h3>
-                <span class="download-type">夸克</span>
-                <a href="https://pan.quark.cn/s/01a134da1ed4" class="download-btn" target="_blank">
-                    <i class="fas fa-download"></i> 立即观看
-                </a>
-            </div>
-        </div>
-        
-
-        <div class="movie-card">
-            
-            <div class="movie-poster-container">
-                <img src="./img/hongbao.jpg" 
-                     alt="S圣父与光之使命2026" 
-                     class="movie-poster"
-                     onerror="this.src=./img/hongbao.jpg">
-                <div class="movie-poster-overlay"></div>
-            </div>
-            <div class="movie-info">
-                <h3 class="movie-title">S圣父与光之使命2026</h3>
-                <span class="download-type">夸克</span>
-                <a href="https://pan.quark.cn/s/0af835f782b8" class="download-btn" target="_blank">
-                    <i class="fas fa-download"></i> 立即观看
-                </a>
-            </div>
-        </div>
-        
-
-        <div class="movie-card">
-            <div class="badge">高分</div>
-            <div class="movie-poster-container">
-                <img src="./img/hongbao.jpg" 
-                     alt="Z智能凶宅2026" 
-                     class="movie-poster"
-                     onerror="this.src=./img/hongbao.jpg">
-                <div class="movie-poster-overlay"></div>
-            </div>
-            <div class="movie-info">
-                <h3 class="movie-title">Z智能凶宅2026</h3>
-                <span class="download-type">夸克</span>
-                <a href="https://pan.quark.cn/s/af5d6e624161" class="download-btn" target="_blank">
-                    <i class="fas fa-download"></i> 立即观看
-                </a>
-            </div>
-        </div>
-        
-            </div>
-            
-            <!-- 调试信息 -->
-            <div style="display: none; margin-top: 10px; font-size: 12px; color: #666;">
-                分类: 欧美电影, 电影数量: 8
-            </div>
-        </section>
-        <br>
-        <section class="category-section" 
-                data-category="热播综艺" 
-                data-count="1"
-                style="opacity: 1; transform: translateY(0); display: block; visibility: visible;">
-            <div class="category-header">
-                <div class="category-icon" style="background: linear-gradient(135deg, #4361ee, #3a0ca3);">
-                    <i class="fas fa-film"></i>
-                </div>
-                <h2 class="category-title">热播综艺</h2>
-                <div class="category-count">
                     <span>1 部影片</span>
                 </div>
             </div>
@@ -1370,15 +1199,15 @@
             
             <div class="movie-poster-container">
                 <img src="./img/hongbao.jpg" 
-                     alt="S声生不息·天涯共此时2026" 
+                     alt="T塔尔萨之王第四季2026" 
                      class="movie-poster"
                      onerror="this.src=./img/hongbao.jpg">
                 <div class="movie-poster-overlay"></div>
             </div>
             <div class="movie-info">
-                <h3 class="movie-title">S声生不息·天涯共此时2026</h3>
+                <h3 class="movie-title">T塔尔萨之王第四季2026</h3>
                 <span class="download-type">夸克</span>
-                <a href="https://pan.quark.cn/s/4159736217ec" class="download-btn" target="_blank">
+                <a href="https://pan.quark.cn/s/0304de700400" class="download-btn" target="_blank">
                     <i class="fas fa-download"></i> 立即观看
                 </a>
             </div>
@@ -1388,7 +1217,68 @@
             
             <!-- 调试信息 -->
             <div style="display: none; margin-top: 10px; font-size: 12px; color: #666;">
-                分类: 热播综艺, 电影数量: 1
+                分类: 欧美剧集, 电影数量: 1
+            </div>
+        </section>
+        <br>
+        <section class="category-section" 
+                data-category="欧美电影" 
+                data-count="2"
+                style="opacity: 1; transform: translateY(0); display: block; visibility: visible;">
+            <div class="category-header">
+                <div class="category-icon" style="background: linear-gradient(135deg, #4361ee, #3a0ca3);">
+                    <i class="fas fa-film"></i>
+                </div>
+                <h2 class="category-title">欧美电影</h2>
+                <div class="category-count">
+                    <span>2 部影片</span>
+                </div>
+            </div>
+            
+            <div class="movies-grid" style="opacity: 1; visibility: visible;">
+                
+        <div class="movie-card">
+            
+            <div class="movie-poster-container">
+                <img src="https://image.tmdb.org/t/p/w500/vcnI9AjHLgLtSA6xPLoo0pMgDfl.jpg" 
+                     alt="C超级倒霉日2026" 
+                     class="movie-poster"
+                     onerror="this.src=./img/hongbao.jpg">
+                <div class="movie-poster-overlay"></div>
+            </div>
+            <div class="movie-info">
+                <h3 class="movie-title">C超级倒霉日2026</h3>
+                <span class="download-type">夸克</span>
+                <a href="https://pan.quark.cn/s/6d344792e472" class="download-btn" target="_blank">
+                    <i class="fas fa-download"></i> 立即观看
+                </a>
+            </div>
+        </div>
+        
+
+        <div class="movie-card">
+            
+            <div class="movie-poster-container">
+                <img src="./img/hongbao.jpg" 
+                     alt="Y以他人之名2026" 
+                     class="movie-poster"
+                     onerror="this.src=./img/hongbao.jpg">
+                <div class="movie-poster-overlay"></div>
+            </div>
+            <div class="movie-info">
+                <h3 class="movie-title">Y以他人之名2026</h3>
+                <span class="download-type">夸克</span>
+                <a href="https://pan.quark.cn/s/972b30989a02" class="download-btn" target="_blank">
+                    <i class="fas fa-download"></i> 立即观看
+                </a>
+            </div>
+        </div>
+        
+            </div>
+            
+            <!-- 调试信息 -->
+            <div style="display: none; margin-top: 10px; font-size: 12px; color: #666;">
+                分类: 欧美电影, 电影数量: 2
             </div>
         </section>
         
